@@ -1,0 +1,17 @@
+[project]
+name = "trellis-example-project"
+version = "0.1.0"
+authors = ["Emma Powers <emma@emmaponders.com>"]
+channels = ["conda-forge"]
+platforms = ["osx-arm64"]
+
+[dependencies]
+python = "3.14.*"
+pip = ">=24,<26"
+
+[pypi-dependencies]
+todo-example = { path = ".", editable = true }
+trellis = { git = "https://github.com/emmapowers/trellis" }
+
+[tasks]
+start = { cmd = "python -m todo_example.main", description = "Run the todo app" }
